@@ -1,6 +1,6 @@
 // constants/featuresData.js
 
-import AdminImage from "../assets/streamlineadmintasks.webp";
+import AdminImage from "../assets/Streamlineadmintasks.webp";
 import CareImage from "../assets/ImproveclientcareTwo.jpg";
 import GrowthImage from "../assets/Manageandgrow.webp";
 
