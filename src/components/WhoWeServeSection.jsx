@@ -1,10 +1,11 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-import ImgTherapist from "../assets/therapist.jpg";
+import ImgTherapist from "../assets/OtTwo.png";
 import ImgSLP from "../assets/Slp.jpg";
 import ImgOT from "../assets/Ot.jpeg";
-import ImgPsych from "../assets/Psychiatrist.jpg";
+import ImgPsych from "../assets/Psychiatristtwo.png";
+import WholePointCircle from "../assets/WholePointCircle.svg"
 
 const specialties = [
   {
@@ -12,18 +13,6 @@ const specialties = [
     image: ImgTherapist,
     description:
       "Our EHR software includes integrated telehealth, a robust template library, and helpful insurance tools, making it easy for you to manage your practice while caring for clients.",
-  },
-  {
-    title: "Speech-Language Pathologists",
-    image: ImgSLP,
-    description:
-      "Streamline documentation, scheduling, and billing so you can focus more on delivering exceptional speech therapy services.",
-  },
-  {
-    title: "Occupational Therapists",
-    image: ImgOT,
-    description:
-      "Whether you’re treating clients in-person or virtually, our practice management software is here to help.",
   },
   {
     title: "Psychiatrists",
@@ -60,13 +49,13 @@ const WhoWeServeSection = () => {
                   <h2
                     className={`text-4xl md:text-5xl transition-all duration-300 flex items-center gap-3 ${
                       isActive
-                        ? "text-[#163C36]"
+                        ? "text-[#6333c7]"
                         : "text-[#8AA19C]"
                     }`}
                   >
                     {/* Leaf icon */}
                     {isActive && (
-                      <span className="text-[#F2C94C] text-2xl">❧</span>
+                      <img className="w-5 h-5" src={WholePointCircle}/>
                     )}
 
                     {item.title}
@@ -88,19 +77,19 @@ const WhoWeServeSection = () => {
           </div>
 
           {/* Button */}
-          <button className="mt-10 px-8 py-3 rounded-full border border-[#163C36] text-[#163C36] transition-all duration-300 hover:bg-[#163C36] hover:text-white" onClick={()=> navigate("/specialty")}>
+          <button className="mt-10 px-8 py-3 rounded-full border border-[#163C36] text-[#163C36] transition-all duration-300 hover:bg-[#d8bd14] hover:border-[#d8bd14] hover:text-white" onClick={()=> navigate("/specialty")}>
             View all specialties
           </button>
         </div>
 
         {/* RIGHT SIDE */}
         <div>
-          <div className="rounded-3xl overflow-hidden">
+          <div className="rounded-3xl bg-[#ebd7fa] overflow-hidden">
             <img
               key={activeIndex}
               src={specialties[activeIndex].image}
               alt={specialties[activeIndex].title}
-              className="w-full object-cover transition-opacity duration-500"
+              className="w-full h-[18rem] object-contain transition-opacity duration-500"
             />
           </div>
 

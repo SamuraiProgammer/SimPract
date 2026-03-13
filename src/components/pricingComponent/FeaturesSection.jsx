@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 
 const FeaturesSection = () => {
   return (
-    <section className="bg-[#E8DBB8] py-20 px-6">
+    <section className="bg-[#cda8f0] py-20 px-6">
       <div className="max-w-7xl mx-auto space-y-12">
 
         {/* ===================== */}
@@ -18,7 +18,6 @@ const FeaturesSection = () => {
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-12 text-[#0D3B3E] text-[18px]">
             <div>Paperless intake documents</div>
-            <div>Telehealth</div>
             <div>Online payments</div>
             <div>Progress notes</div>
             <div>EHR mobile app</div>

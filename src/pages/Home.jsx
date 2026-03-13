@@ -13,7 +13,6 @@ const Home = () => {
       <TrustAuthoritySection />
       <WhoWeServeSection />
       <ThriveToolsSection />
-      <TestimonialCarousel />
       <OnboardingSteps/>
     </>
   )

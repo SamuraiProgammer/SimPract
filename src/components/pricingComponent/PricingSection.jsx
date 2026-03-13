@@ -101,7 +101,7 @@ export default function PricingSection() {
   const [isLongTrial, setIsLongTrial] = useState(true); // true = 30-day, false = 7-day
 
   return (
-    <section className="py-16 bg-[#fff4cc]">
+    <section className="py-16 bg-[#ebd7fa]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Headline */}
         <div className="text-center mb-12">
@@ -227,8 +227,8 @@ export default function PricingSection() {
     <button
       className={`mt-8 w-full py-3 px-6 rounded-full font-medium text-lg ${
         plan.buttonVariant === 'primary'
-          ? 'bg-[#ffc600] hover:bg-[#ffd233] text-black'
-          : 'border border-[#123333] hover:bg-[#123333] hover:text-white text-[#123333]'
+          ? 'bg-[#722ed1] hover:bg-[#722ed1] text-white'
+          : 'border border-[#123333] hover:bg-[#d8bd14] hover:border-[#d8bd14] hover:text-white text-[#123333]'
       } transition-colors`}
     >
       {plan.buttonText}

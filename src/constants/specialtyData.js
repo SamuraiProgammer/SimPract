@@ -1,7 +1,7 @@
 // constants/specialtyData.js
 
-import AdminImage from "../assets/Mentalandbehavioral.webp";
-import CareImage from "../assets/Alliedhealth.webp";
+import AdminImage from "../assets/MentalandbehavioralTwo.jpg";
+import CareImage from "../assets/AlliedhealthTwo.jpg";
 import GrowthImage from "../assets/Integrativehealth.webp";
 
 export const specialtySections = [
@@ -72,11 +72,6 @@ export const specialtySections = [
         slug: "credentialing",
       },
       {
-        title: "Insurance",
-        linkText: "Simplify claims",
-        slug: "insurance",
-      },
-      {
         title: "Billing & payments",
         linkText: "Modernize your client billing",
         slug: "billing-payments",
@@ -114,11 +109,6 @@ export const specialtySections = [
         title: "Credentialing",
         linkText: "Get credentialed for free",
         slug: "credentialing",
-      },
-      {
-        title: "Insurance",
-        linkText: "Simplify claims",
-        slug: "insurance",
       },
       {
         title: "Billing & payments",

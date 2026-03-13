@@ -2,7 +2,8 @@ import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
 import SoloPractices from "../../assets/Solopractices.jpg";
-import GroupPractices from "../../assets/Grouppractices.jpg";
+import GroupPractices from "../../assets/GrouppracticesTwo.jpg";
+import WholePointCircle from "../../assets/WholePointCircle.svg"
 
 const specialties = [
   {
@@ -46,13 +47,13 @@ const WhoWeServe = () => {
                   <h2
                     className={`text-4xl md:text-5xl transition-all duration-300 flex items-center gap-3 ${
                       isActive
-                        ? "text-[#163C36]"
+                        ? "text-[#6333c7]"
                         : "text-[#8AA19C]"
                     }`}
                   >
                     {/* Leaf icon */}
                     {isActive && (
-                      <span className="text-[#F2C94C] text-2xl">❧</span>
+                      <img className="w-5 h-5" src={WholePointCircle}/>
                     )}
 
                     {item.title}

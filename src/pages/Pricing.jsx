@@ -8,7 +8,6 @@ const Pricing = () => {
     <>
         <PricingSection/>
         <FeaturesSection />
-        <FAQsSection />
     </>
   )
 }

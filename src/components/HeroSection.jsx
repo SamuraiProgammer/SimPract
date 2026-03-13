@@ -2,6 +2,7 @@ import React from "react";
 import { Button } from "antd";
 import { UserOutlined } from "@ant-design/icons";
 import heroVideo from "../assets/videos/hero-video.mp4";
+import HeroImg from "../assets/hero-bg-two.jpeg"
 import { useNavigate } from "react-router-dom";
 
 const HeroSection = () => {
@@ -9,7 +10,7 @@ const HeroSection = () => {
   return (
     <section className="relative w-full h-screen overflow-hidden">
       {/* Background Video */}
-      <video
+      {/* <video
         autoPlay
         loop
         muted
@@ -17,7 +18,9 @@ const HeroSection = () => {
         className="absolute top-0 left-0 w-full h-full object-cover"
       >
         <source src={heroVideo} type="video/mp4" />
-      </video>
+      </video> */}
+      {/* Background Image */}
+      <img className="absolute top-0 left-0 w-full h-full object-cover" src={HeroImg} alt="Hero Image" />
 
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/40"></div>
@@ -37,34 +40,18 @@ const HeroSection = () => {
 
         {/* CTA Cards */}
         <div className="flex flex-col md:flex-row gap-6 mt-10">
-          {/* Card 1 */}
-          <div className="bg-white/10 backdrop-blur-md border border-yellow-400 rounded-xl p-6 w-full md:w-80">
-            <div className="flex items-center gap-3 text-white text-lg font-medium">
-              <UserOutlined />
-              Get credentialed for free
-            </div>
-            <p className="text-white/80 mt-3 text-sm">
-              Get paneled with up to two payers when you sign up for
-              SimplePractice.
-            </p>
-            <div className="flex items-center gap-6 ml-auto mt-4">
-              <button className="bg-yellow-400 hover:bg-yellow-500 px-6 py-2.5 rounded-full font-medium transition-all">
-                claim this offer
-              </button>
-            </div>
-          </div>
 
           {/* Card 2 */}
-          <div className="bg-white/10 backdrop-blur-md border border-yellow-400 rounded-xl p-6 w-full md:w-80">
+          <div className="bg-white/10 backdrop-blur-md border border-[#722ed1] rounded-xl p-6 w-full md:w-80">
             <h3 className="text-white text-lg font-medium">
               Free 30-day trial
             </h3>
             <p className="text-white/80 mt-3 text-sm">
-              Explore our EHR free for 30 days, no credit card required.
+              Explore our EHR practice management free for 30 days, no credit card required.
             </p>
             <div className="flex items-center gap-6 ml-auto mt-4">
-              <button className="border border-yellow-400 hover:bg-yellow-500 px-6 py-2.5 rounded-full font-medium transition-all" onClick={()=> navigate("/login")}>
-                start free trial
+              <button className="border border-[#722ed1] hover:bg-[#722ed1] text-[#722ed1] hover:text-white px-6 py-2.5 rounded-full font-medium transition-all" onClick={()=> navigate("/login")}>
+                Book Your Demo
               </button>
             </div>
           </div>

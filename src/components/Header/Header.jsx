@@ -1,149 +1,13 @@
 import React, { useState, useRef } from "react";
+import WhatsappTalk from "../../components/WhatsappTalk";
 import {
   DownOutlined,
   MenuOutlined,
   CloseOutlined,
 } from "@ant-design/icons";
 import Logo from "../../assets/Logo.svg";
-import { NavLink, useNavigate } from "react-router-dom";
-
-const menuData = {
-  who: {
-    leftTitle: "Who we're for",
-    leftDesc:
-      "No matter where you are in your private practice journey, we're here to help with easy-to-use tools.",
-    leftImage:
-      "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?q=80&w=800",
-    columns: [
-      {
-        title: "BY PRACTICE TYPE",
-        items: [
-          { label: "New practices" },
-          { label: "Solo practices" },
-          { label: "Group practices" },
-        ],
-      },
-      {
-        title: "BY SPECIALITY",
-        items: [
-          { label: "Therapists" },
-          { label: "Speech-language pathologists" },
-          { label: "Occupational therapists" },
-        ],
-      },
-      {
-        title: "",
-        items: [
-          { label: "Psychiatrists" },
-          { label: "All specialities" },
-        ],
-      },
-    ],
-  },
-
-  resources: {
-    leftTitle: "Resources",
-    leftDesc:
-      "Whether you're providing or seeking care, we offer helpful tools and tips.",
-    leftImage:
-      "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800",
-    columns: [
-      {
-        title: "FOR PRACTITIONERS",
-        items: [
-          { label: "Blog", desc: "Find inspiration and insights." },
-          {
-            label: "Resources",
-            desc: "Download free worksheets and templates.",
-          },
-          { label: "Events", desc: "Watch expert-led sessions on demand." },
-        ],
-      },
-      {
-        title: "FOR CLIENTS",
-        items: [
-          {
-            label: "Find a therapist",
-            desc: "Connect with the right therapist for you.",
-            external: true,
-          },
-          {
-            label: "Therapy-seeker resources",
-            desc: "View useful content, news, and advice.",
-            external: true,
-          },
-        ],
-      },
-      {
-        title: "PRODUCT SUPPORT",
-        items: [
-          {
-            label: "Product tutorials",
-            desc: "See how to get the most out of SimplePractice.",
-            external: true,
-          },
-          {
-            label: "Help Center",
-            desc: "Get answers and advice from our team.",
-            external: true,
-          },
-          {
-            label: "FAQs",
-            desc: "Explore all of our frequently asked questions.",
-          },
-        ],
-      },
-    ],
-  },
-};
-
-const featuresData = {
-  title: "Features",
-  description: "From admin work to clinical care, our tools simplify every part of practice management.",
-  links: [
-    { label: "Features overview", underline: true },
-    { label: "Product demo", underline: true },
-  ],
-  columns: [
-    {
-      title: "STREAMLINE ADMIN TASKS",
-      items: [
-        "AI Note Taker",
-        "Scheduling",
-        "Billing & payments",
-        "Insurance",
-        "Notes & documentation",
-      ],
-    },
-    {
-      title: "OPTIMIZE CLIENT CARE",
-      items: [
-        "Telehealth",
-        "Client Portal",
-        "Measurement-based care",
-        "ePrescribe",
-        "Secure messaging",
-      ],
-    },
-    {
-      title: "MANAGE & GROW YOUR PRACTICE",
-      items: [
-        "EHR mobile app",
-        "Analytics & reports",
-        "Online appointment requests",
-        "Team management",
-      ],
-    },
-    {
-      title: "PRIVACY & SUPPORT",
-      items: [
-        "HIPAA-compliant security",
-        "Support",
-        "Switching to SimplePractice",
-      ],
-    },
-  ],
-};
+import { Link, NavLink, useNavigate } from "react-router-dom";
+import {menuData, featuresData} from "../../constants/headerData.js"
 
 const Header = () => {
   const [activeMenu, setActiveMenu] = useState(null);
@@ -238,7 +102,6 @@ const Header = () => {
           <div className="hidden lg:flex items-center gap-8 ml-10">
             <NavItem label="Who we're for" menuKey="who" />
             <FeaturesNavItem />
-            <NavItem label="Resources" menuKey="resources" />
 
             <div className="relative px-3 py-5 cursor-pointer group">
               <NavLink to="/pricing"><span className="font-medium text-[1rem]">Pricing</span></NavLink>
@@ -246,10 +109,17 @@ const Header = () => {
             </div>
           </div>
 
+          
+
           <div className="hidden lg:flex items-center gap-6 ml-auto">
-            <button className="font-medium text-[1rem]" onClick={()=> navigate("/login")}>Sign in</button>
-            <button className="bg-yellow-400 hover:bg-yellow-500 px-6 py-2.5 rounded-full font-medium transition-all" onClick={()=> navigate("/register")}>
-              Start free trial
+            <WhatsappTalk
+              phoneNumber="918448154111"
+              message="Hi"
+              tooltip="Click here to chat on WhatsApp!"
+            />
+            <button className="font-medium hover:text-[#6333c7] text-[1rem]" onClick={()=> navigate("/login")}>Sign in</button>
+            <button className="bg-[#722ed1] text-white px-6 py-2.5 rounded-full font-medium transition-all" onClick={()=> navigate("/register")}>
+              Book a Demo
             </button>
           </div>
 
@@ -277,7 +147,7 @@ const Header = () => {
           {activeMenu === "features" && (
             <div className="max-w-[1300px] mx-auto px-6">
               {/* Yellow Banner Section */}
-              <div className="bg-yellow-100 rounded-2xl px-8 py-8 my-8">
+              <div className="bg-[#ebd7fa] rounded-2xl px-8 py-8 my-8">
                 <h3 className="text-2xl font-semibold mb-3">
                   {featuresData.title}
                 </h3>
@@ -286,13 +156,13 @@ const Header = () => {
                 </p>
                 <div className="flex gap-6">
                   {featuresData.links.map((link, index) => (
-                    <a
+                    <Link
                       key={index}
-                      href="#"
+                      to="/features"
                       className="text-[15px] font-medium underline hover:no-underline"
                     >
                       {link.label}
-                    </a>
+                    </Link>
                   ))}
                 </div>
               </div>
@@ -306,8 +176,8 @@ const Header = () => {
                     </h4>
                     <ul className="space-y-4">
                       {col.items.map((item, i) => (
-                        <li key={i} className="cursor-pointer">
-                          <span className="text-[15px] hover:text-gray-600 transition">
+                        <li key={i}>
+                          <span className="text-[15px] transition">
                             {item}
                           </span>
                         </li>
@@ -389,13 +259,13 @@ const Header = () => {
         <div className="flex flex-col p-8 gap-6 text-[1.2rem] font-medium">
           <div>Who we're for</div>
           <div>Features</div>
-          <div>Resources</div>
+          {/* <div>Resources</div> */}
           <div>Pricing</div>
 
           <div className="border-t pt-6 flex flex-col gap-4">
             <button className="text-left">Sign in</button>
-            <button className="bg-yellow-400 py-3 rounded-full" onClick={()=> navigate("/register")}>
-              Start free trial
+            <button className="bg-[#722ed1] py-3 rounded-full" onClick={()=> navigate("/register")}>
+              Book a demo
             </button>
           </div>
         </div>

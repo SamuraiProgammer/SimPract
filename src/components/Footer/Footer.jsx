@@ -25,13 +25,6 @@ export default function Footer() {
       'All specialties',
       'Sign in'
     ],
-    'Company': [
-      'Press',
-      'Partner with us',
-      'Refer a colleague',
-      'Health Plans',
-      'Track Your Hours'
-    ],
     'Help & support': [
       'Product tutorials'
     ]
@@ -39,7 +32,6 @@ export default function Footer() {
 
   const clientsLinks = [
     'Access Client Portal',
-    'Join telehealth',
     'Find a therapist',
     'Therapy-seeker resources'
   ];
@@ -78,86 +70,19 @@ export default function Footer() {
 
   return (
     <div className="w-full bg-[#ffe999] rounded-t-[3rem]">
-      {/* CTA Section */}
-      <div className="max-w-7xl mx-auto px-6 py-16 md:py-20">
-        <div className="flex flex-col md:flex-row items-center md:items-start gap-8 md:gap-12">
-          <div className="flex-shrink-0">
-            <div className="w-32 h-32 md:w-40 md:h-40 bg-yellow-400 rounded-lg flex items-center justify-center border-8 border-gray-800 relative">
-              <Monitor className="w-16 h-16 md:w-20 md:h-20 text-white" strokeWidth={2.5} />
-              <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-24 md:w-32 h-3 md:h-4 bg-gray-800 rounded-t-sm"></div>
-            </div>
-          </div>
-          <div className="flex-1 text-center md:text-left">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold text-gray-900 mb-4">
-              Start for free
-            </h2>
-            <p className="text-base md:text-lg text-gray-700 mb-6 max-w-2xl">
-              Try our practice management software and all its features free for 30 days, no credit card required.
-            </p>
-            <button className="bg-gray-900 text-white px-6 py-3 rounded-full font-medium hover:bg-gray-800 transition-colors">
-              Start free trial
-            </button>
-          </div>
-        </div>
-      </div>
 
       {/* Main Footer */}
       <div className="bg-yellow-400">
         <div className="max-w-7xl mx-auto px-6 py-12">
           {/* Disclaimer */}
           <div className="mb-8 text-sm text-gray-800 space-y-2">
-            <p>*Based on SimplePractice system data</p>
+            <p>*Based on SageTurtle system data</p>
             <p>All names are fictitious and for illustrative purposes only. Names used do not represent actual practitioners or clients.</p>
           </div>
 
           <div className="border-t border-gray-800 pt-12">
-            {/* Desktop Layout */}
-            <div className="hidden md:grid md:grid-cols-6 gap-8 lg:gap-12 mb-12">
-              {/* Newsletter Section */}
-              <div className="col-span-2">
-                <div className="mb-8">
-                  <div className="flex items-center gap-2 mb-6">
-                    <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center">
-                      <div className="w-4 h-4 bg-yellow-400 rounded-full"></div>
-                    </div>
-                    <span className="text-xl font-semibold text-gray-900">SimplePractice</span>
-                  </div>
-                  <h3 className="text-2xl font-semibold text-gray-900 mb-4">
-                    Sign up for updates
-                  </h3>
-                  <div className="relative">
-                    <input
-                      type="email"
-                      placeholder="Email address"
-                      disabled
-                      className="w-full px-4 py-3 bg-white border-2 border-gray-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900"
-                    />
-                    <button className="absolute right-2 top-1/2 -translate-y-1/2 p-2 hover:bg-gray-100 rounded-md transition-colors">
-                      <ArrowRight className="w-5 h-5 text-gray-900" />
-                    </button>
-                  </div>
-                  <p className="text-xs text-gray-800 mt-3 leading-relaxed">
-                    By entering your email address, you are opting-in to receive emails from SimplePractice on its various products, solutions, and/or offerings. Unsubscribe anytime.
-                  </p>
-                  
-                  {/* Social Icons */}
-                  <div className="flex gap-3 mt-6">
-                    <a href="#" className="w-10 h-10 border-2 border-gray-900 rounded-md flex items-center justify-center hover:bg-gray-900 hover:text-white transition-colors">
-                      <Facebook className="w-5 h-5" />
-                    </a>
-                    <a href="#" className="w-10 h-10 border-2 border-gray-900 rounded-md flex items-center justify-center hover:bg-gray-900 hover:text-white transition-colors">
-                      <Twitter className="w-5 h-5" />
-                    </a>
-                    <a href="#" className="w-10 h-10 border-2 border-gray-900 rounded-md flex items-center justify-center hover:bg-gray-900 hover:text-white transition-colors">
-                      <Instagram className="w-5 h-5" />
-                    </a>
-                    <a href="#" className="w-10 h-10 border-2 border-gray-900 rounded-md flex items-center justify-center hover:bg-gray-900 hover:text-white transition-colors">
-                      <Linkedin className="w-5 h-5" />
-                    </a>
-                  </div>
-                </div>
-              </div>
-
+            {/* Desktop Layout - 4 columns with equal distribution */}
+            <div className="hidden md:grid md:grid-cols-4 gap-8 lg:gap-12 mb-12">
               {/* About our product */}
               <div>
                 <h4 className="font-semibold text-gray-900 mb-4">About our product</h4>
@@ -172,7 +97,7 @@ export default function Footer() {
                 </ul>
               </div>
 
-              {/* For practitioners + For clients */}
+              {/* For practitioners */}
               <div>
                 <h4 className="font-semibold text-gray-900 mb-4">For practitioners</h4>
                 <ul className="space-y-3 mb-8">
@@ -184,24 +109,13 @@ export default function Footer() {
                     </li>
                   ))}
                 </ul>
-                
+              </div>
+
+              {/* For clients */}
+              <div>
                 <h4 className="font-semibold text-gray-900 mb-4">For clients</h4>
                 <ul className="space-y-3">
                   {clientsLinks.map((link) => (
-                    <li key={link}>
-                      <a href="#" className="text-gray-800 hover:text-gray-900 hover:underline transition-colors text-sm">
-                        {link}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Company */}
-              <div>
-                <h4 className="font-semibold text-gray-900 mb-4">Company</h4>
-                <ul className="space-y-3">
-                  {footerSections['Company'].map((link) => (
                     <li key={link}>
                       <a href="#" className="text-gray-800 hover:text-gray-900 hover:underline transition-colors text-sm">
                         {link}
@@ -228,13 +142,6 @@ export default function Footer() {
 
             {/* Mobile Layout - Accordions */}
             <div className="md:hidden space-y-6 mb-12">
-              {/* Newsletter Section - Always visible on mobile */}
-              <div className="bg-yellow-300 p-6 rounded-lg -mx-6">
-                <p className="text-sm text-gray-800 mb-4 leading-relaxed">
-                  By entering your email address, you are opting-in to receive emails from SimplePractice on its various products, solutions, and/or offerings. Unsubscribe anytime.
-                </p>
-              </div>
-
               {/* Accordion Sections */}
               {Object.entries(mobileFooterSections).map(([title, links]) => (
                 <div key={title} className="border-b-2 border-gray-900 pb-4">
@@ -347,80 +254,3 @@ export default function Footer() {
     </div>
   );
 }
-
-// import { Input, Button } from 'antd';
-// import {
-//   FacebookOutlined,
-//   TwitterOutlined,
-//   InstagramOutlined,
-//   LinkedinOutlined,
-//   SendOutlined,
-// } from '@ant-design/icons';
-
-// const footerLinks = {
-//   'About our product': ['Product demo', 'Pricing', 'Compare', 'All features', 'Customer stories', 'Reviews'],
-//   'For practitioners': ['Switch to SimplePractice', 'New practices', 'Solo practices', 'Group practices', 'All specialties', 'Sign in'],
-//   'For clients': ['Access Client Portal', 'Join telehealth', 'Find a therapist'],
-//   'Company': ['About us', 'Careers', 'Press', 'Partner with us', 'Refer a colleague'],
-//   'Help & support': ['Help Center', 'FAQs', 'Product tutorials'],
-// };
-
-// const Footer = () => {
-//   return (
-//     <footer className="bg-primary text-primary-foreground">
-//       <div className="section-container py-12 lg:py-16">
-//         <div className="grid lg:grid-cols-6 gap-8 mb-12">
-//           <div className="lg:col-span-2">
-//             <h3 className="text-xl font-display mb-4">SimplePractice</h3>
-//             <p className="text-sm text-primary-foreground/70 mb-4">Sign up for updates</p>
-//             <div className="flex gap-2">
-//               <Input
-//                 placeholder="Email address"
-//                 className="!bg-primary-foreground/10 !border-primary-foreground/20 !text-primary-foreground !placeholder-primary-foreground/40 !rounded-full"
-//               />
-//               <Button
-//                 icon={<SendOutlined />}
-//                 className="!bg-accent !border-accent !text-accent-foreground !rounded-full"
-//               />
-//             </div>
-//             <div className="flex gap-4 mt-6 text-xl text-primary-foreground/70">
-//               <FacebookOutlined className="hover:text-primary-foreground cursor-pointer transition-colors" />
-//               <TwitterOutlined className="hover:text-primary-foreground cursor-pointer transition-colors" />
-//               <InstagramOutlined className="hover:text-primary-foreground cursor-pointer transition-colors" />
-//               <LinkedinOutlined className="hover:text-primary-foreground cursor-pointer transition-colors" />
-//             </div>
-//           </div>
-
-//           {Object.entries(footerLinks).map(([title, links]) => (
-//             <div key={title}>
-//               <h4 className="text-sm font-semibold mb-3 text-primary-foreground/90">{title}</h4>
-//               <ul className="space-y-2">
-//                 {links.map((link) => (
-//                   <li key={link}>
-//                     <a href="#" className="text-xs text-primary-foreground/60 hover:text-primary-foreground transition-colors">
-//                       {link}
-//                     </a>
-//                   </li>
-//                 ))}
-//               </ul>
-//             </div>
-//           ))}
-//         </div>
-
-//         <div className="border-t border-primary-foreground/15 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-//           <p className="text-xs text-primary-foreground/50">
-//             Proudly made in Noida, UP © 2026 SimplePractice, LLC
-//           </p>
-//           <div className="flex gap-4 text-xs text-primary-foreground/50">
-//             <a href="#" className="hover:text-primary-foreground transition-colors">Terms</a>
-//             <a href="#" className="hover:text-primary-foreground transition-colors">Privacy</a>
-//             <a href="#" className="hover:text-primary-foreground transition-colors">BAA</a>
-//             <a href="#" className="hover:text-primary-foreground transition-colors">System status</a>
-//           </div>
-//         </div>
-//       </div>
-//     </footer>
-//   );
-// };
-
-// export default Footer;

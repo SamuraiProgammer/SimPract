@@ -48,7 +48,7 @@ const FeatureCategorySection = ({
             <div
               key={index}
               onClick={() => handleCardClick(card.slug)}
-              className="group border border-gray-200 rounded-3xl p-8 cursor-pointer transition-all duration-300 hover:bg-[#fff4cc]"
+              className="group border border-gray-200 rounded-3xl p-8 cursor-pointer transition-all duration-300 hover:bg-[#ebd7fa]"
             >
               {/* Icon */}
               {card.icon && (
@@ -63,7 +63,7 @@ const FeatureCategorySection = ({
               </h3>
 
               {/* Link Text */}
-              <p className="text-[#123333] font-medium underline underline-offset-4 decoration-[#f4b400] group-hover:no-underline">
+              <p className="text-[#123333] font-medium underline underline-offset-4 decoration-[#6333c7] group-hover:no-underline">
                 {card.linkText}
               </p>
             </div>

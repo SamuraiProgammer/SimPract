@@ -1,7 +1,7 @@
 // constants/featuresData.js
 
 import AdminImage from "../assets/streamlineadmintasks.webp";
-import CareImage from "../assets/Improveclientcare.webp";
+import CareImage from "../assets/ImproveclientcareTwo.jpg";
 import GrowthImage from "../assets/Manageandgrow.webp";
 
 export const featuresSections = [
